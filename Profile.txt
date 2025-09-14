@@ -3,3 +3,5 @@ Middle Name: Amper
 Last Name: Salabit
 Age:20
 Birthdate 11/28/2005
+Bukidnon
+Religion: Catholic
